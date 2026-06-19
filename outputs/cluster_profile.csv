@@ -1,0 +1,4 @@
+cluster,customer_segment,users_count,avg_age,avg_impressions,avg_clicks,avg_purchases,avg_ctr,avg_conversion_rate,avg_engagement_rate,avg_purchase_rate,avg_unique_ads_seen,avg_unique_campaigns_seen
+0,Interested But Not Converted,3583,27.7887,38.3184,5.3092,0.0698,0.1447,0.0114,0.2068,0.0017,41.273,28.072
+1,Low Engagement Viewers,4785,27.4669,31.377,3.1778,0.0015,0.1062,0.0,0.1562,0.0,32.8846,23.7758
+2,High Value Customers,1582,27.8003,33.1087,3.6979,1.1214,0.1165,0.3823,0.1691,0.0347,35.9595,25.4798
